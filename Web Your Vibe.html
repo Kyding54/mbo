@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Vibe</title>
+
+    <style>
+        body {
+            background-color: #ffffff;
+            color: #222222;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0 24px 24px 24px;
+        }
+
+        h1,
+        h2,
+        p,
+        ul,
+        table {
+            max-width: 900px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        .navbar {
+            margin-bottom: 20px;
+        }
+
+        .logo-kiri {
+            display: block;
+            margin-bottom: 20px;
+        }
+
+        table {
+            width: 80%;
+            border-collapse: collapse;
+            background-color: lightblue;
+        }
+
+        th,
+        td {
+            border: 1px solid #5f9ea0;
+            padding: 8px 12px;
+            text-align: left;
+        }
+
+        .jejer-foto {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 40px;
+            margin: 0 auto 30px;
+        }
+
+        @keyframes munculNaik {
+            from {
+                opacity: 0;
+                transform: translateY(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .jejer-foto img {
+            width: min(250px, 100%);
+            height: 300px;
+            object-fit: cover;
+            border-radius: 8px;
+            animation: munculNaik 1.5s ease-out;
+        }
+
+        .instagram-link {
+            color: #c13584;
+            font-weight: 600;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 30px;
+            align-items: center;
+            margin-left: 20px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #222222;
+            font-weight: 500;
+        }
+
+        .dropdown-toggle {
+            cursor: pointer;
+        }
+
+        .wa-float {
+            position: fixed;
+            right: 30px;
+            bottom: 30px;
+            z-index: 1000;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 15px 25px;
+            border-radius: 50px;
+            background-color: #25d366;
+            color: #ffffff;
+            font-weight: 600;
+            text-decoration: none;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+            transition: transform 0.3s;
+        }
+
+        .wa-float:hover {
+            transform: scale(1.05);
+        }
+
+        @media (max-width: 768px) {
+            body {
+                padding: 16px;
+            }
+
+            .logo {
+                width: 120px;
+                height: auto;
+                display: block;
+            }
+
+            .jejer-foto {
+                gap: 16px;
+            }
+
+            .wa-float {
+                right: 20px;
+                bottom: 20px;
+                padding: 12px 20px;
+                font-size: 14px;
+            }
+        }
+
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+
+        .dropdown-menu {
+            display: none;
+            position: absolute;
+            background-color: #ffffff;
+            min-width: 150px;
+            box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+            border-radius: 8px;
+            padding: 10px 0;
+            z-index: 1;
+            top: 100%;
+        }
+
+        .dropdown-menu a {
+            display: block;
+            padding: 10px 20px;
+            font-weight: normal;
+            text-decoration: none;
+        }
+
+        .dropdown-menu a:hover {
+            background-color: #f1f1f1;
+            color: black;
+        }
+
+        .dropdown:hover .dropdown-menu {
+            display: block;
+        }
+
+        .navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1100px;
+    margin: 0 auto 60px;
+    padding: 20px 0;
+}
+
+.logo-kiri {
+    margin-bottom: 0;
+}
+
+.logo-kiri img {
+    width: 100px;
+    display: block;
+}
+
+.nav-links {
+    display: flex;
+    gap: 35px;
+    align-items: center;
+    margin-left: 0;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #222222;
+    font-weight: 500;
+    font-size: 18px;
+}
+        
+    </style>
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="logo-kiri">
+            <img src="./Your Vibe.png" alt="Your Vibe Logo" width="150">
+        </div>
+
+        <div class="nav-links">
+            <a href="./Web Your Vibe.html" target="_blank" rel="noopener noreferrer">Home</a>
+            
+            <div class="dropdown">
+                <a href="#" class="dropdown-toggle">Produk</a>
+                <div class="dropdown-menu">
+                    <a href="./T-shirt.html" target="_blank" rel="noopener noreferrer">T-Shirt</a>
+                    <a href="./Hoodie.html#Hoodie" target="_blank" rel="noopener noreferrer">Hoodie</a>
+                    <a href="./Sweetpants.html#Sweetpants" target="_blank" rel="noopener noreferrer">Sweetpants</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+
+    <h2>Selamat Datang di Your Vibe</h2>
+
+    <p>
+        Your Vibe adalah usaha fashion simple yang menyediakan berbagai fashion dengan harga terjangkau.
+        Kami percaya, setiap individu memiliki vibe unik yang mampu mempresentasikan dirinya.
+    </p>
+
+    <h2>Tentang Kami</h2>
+
+    <p>
+        Your Vibe berdiri pada tahun 2026.
+        Kami menyediakan fashion yang cocok untuk pelajar,
+        mahasiswa, dan masyarakat umum.
+    </p>
+
+    <h2>Produk Kami</h2>
+    
+    <div class="jejer-foto">
+        <img src="./hoodie.jpg" alt="Hoodie Your Vibe">
+        <img src="./sweetpants.jpg" alt="Sweetpants Your Vibe">
+    </div>
+
+    <ul>
+        <li>Kaos</li>
+        <li>Hoodie</li>
+        <li>Sweetpants</li>
+    </ul>
+
+    <h2>Daftar Harga</h2>
+
+    <table>
+        <tr>
+            <th>Produk</th>
+            <th>Harga</th>
+        </tr>
+
+        <tr>
+            <td>kaos</td>
+            <td>Rp80.000</td>
+        </tr>
+
+        <tr>
+            <td>Hoodie</td>
+            <td>Rp250.000</td>
+        </tr>
+
+        <tr>
+            <td>Sweetpants</td>
+            <td>Rp120.000</td>
+        </tr>
+
+    </table>
+
+    <h2>Jam Buka</h2>
+
+    <p>
+        Senin - Sabtu: 10.00 - 22.00 WIB
+        <br>
+        Minggu: Libur
+    </p>
+
+    <h2>Hubungi Kami</h2>
+
+    <p>
+        Alamat:
+        <a href="https://maps.app.goo.gl/TmKFxYW55ciDxcD6A" target="_blank" rel="noopener noreferrer">
+            Jl. Melati No.40, Lowokwaru, Kec. Lowokwaru, Kota Malang, Jawa Timur 65141
+        </a>
+        <br>
+    </p>
+
+    <p>
+        Instagram:
+        <a href="https://www.instagram.com/vyb.fficial?igsh=NW03Mjhub2ZmaGgx" class="instagram-link" target="_blank" rel="noopener noreferrer">
+            @vyb.fficial
+        </a>
+    </p>
+    <a href="https://wa.me/6282257013919?text=Halo%20min,%20saya%20mau%20tanya%20koleksi%20VYB" class="wa-float" target="_blank" rel="noopener noreferrer">
+        Chat Kami
+    </a>
+
+    <hr>
+
+    <p>
+        Terima kasih sudah mengunjungi Your Vibe!
+    </p>
+
+
+</body>
+</html>

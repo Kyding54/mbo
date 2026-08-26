@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Vibe - T-Shirt</title>
+
+    <style>
+      img {
+            width: 250px;
+            height: auto;
+            border-radius: 8px;
+        }
+
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+
+        .dropdown-menu {
+            display: none;
+            position: absolute;
+            background-color: #ffffff;
+            min-width: 150px;
+            box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+            border-radius: 8px;
+            padding: 10px 0;
+            z-index: 1;
+            top: 100%;
+        }
+
+        .dropdown-menu a {
+            display: block;
+            padding: 10px 20px;
+            font-weight: normal;
+            text-decoration: none;
+        }
+
+        .dropdown-menu a:hover {
+            background-color: #f1f1f1;
+            color: black;
+        }
+
+        .dropdown:hover .dropdown-menu {
+            display: block;
+        }
+
+        .navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1100px;
+    margin: 0 auto 60px;
+    padding: 20px 0;
+}
+
+.logo-kiri {
+    margin-bottom: 0;
+}
+
+.logo-kiri img {
+    width: 150px;
+    display: block;
+}
+
+.nav-links {
+    display: flex;
+    gap: 35px;
+    align-items: center;
+    margin-left: 0;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #222222;
+    font-weight: 500;
+    font-size: 18px;
+}
+    </style> 
+            
+</head>
+<body>
+  
+     <nav class="navbar">
+        <div class="logo-kiri">
+            <img src="./Your Vibe.png" alt="Your Vibe Logo" width="150">
+        </div>
+
+        <div class="nav-links">
+            <a href="./Web Your Vibe.html" target="_blank" rel="noopener noreferrer">Home</a>
+            
+            <div class="dropdown">
+                <a href="#" class="dropdown-toggle">Produk</a>
+                <div class="dropdown-menu">
+                    <a href="./T-shirt.html" target="_blank" rel="noopener noreferrer">T-Shirt</a>
+                    <a href="./produk.html#Hoodie">Hoodie</a>
+                    <a href="./produk.html#Sweetpants">Sweetpants</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+      <img src="./baju.jpg" alt="T-Shirt Your Vibe">
+</body>
+</html>
